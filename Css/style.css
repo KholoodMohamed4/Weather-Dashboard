@@ -1,0 +1,55 @@
+body {
+    font-family: "Titillium Web", sans-serif;
+    color: white;
+}
+
+.main {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.653), rgba(0, 0, 0, 0.5)),
+        url(../Images/background.png) !important;
+    height: 500px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    font-size: 1.2rem;
+}
+
+
+.temperature {
+    font-size: 9rem;
+    font-weight: 500;
+    position: relative;
+    line-height: 1;
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+}
+
+.temperature sup {
+    font-size: 2.5rem;
+    position: absolute;
+    top: 30px;
+    /* right: 6rem; */
+}
+.input-group input {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  border: none;
+}
+
+.input-group input::placeholder {
+  color: #dfd9d9;
+}
+
+.input-group input:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: none;
+}
+
+.btn-primary {
+  background-color: #e6a941d3;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #ac7412d3;
+}
